@@ -64,7 +64,7 @@ const default_links = {
       </div>
       <LandingPage v-else />
     </div>
-    <Footer :links="store.metadata.links || default_links" logo="logo.svg" copyright="Copyright Antmicro, 2023-2025." />
+    <Footer :links="store.metadata.links || default_links" logo="logo.svg" copyright="Copyright Antmicro, 2023-2026." />
   </div>
 </template>
 
